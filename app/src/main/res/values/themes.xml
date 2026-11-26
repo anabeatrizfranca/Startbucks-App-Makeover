@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.StarbuckssNewApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/greenDark</item> -->
+    </style>
+
+    <style name="Theme.StarbuckssNewApp" parent="Base.Theme.StarbuckssNewApp" />
+</resources>
